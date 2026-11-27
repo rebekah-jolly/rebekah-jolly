@@ -1,4 +1,4 @@
-## Hi there 👋
+## Welcome to My Repo
 
 I’m a technical writer with a master’s degree in technical communications and over five years of experience in software documentation. After being in project and program management for the past three years, I’ve decided to transition into a more technical documentation focused position. My last professional position intersected project delivery and technical writing, where my performance was measured on project outcomes and adoption. 
 
